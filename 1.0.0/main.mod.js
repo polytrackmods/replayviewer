@@ -1,4 +1,4 @@
-import { PolyMod, MixinType } from "https://cdn.polymodloader.com/cb/polytrackmods/PolyModLoader/0.6.3/PolyTypes.js";
+import { PolyMod, MixinType } from "https://cdn.polymodloader.com/pml/PolyModLoader/0.6.3/PolyTypes.js";
 
 const defaultFrames = 600000;
 const carStyle = `Zt.A.deserializeSafe("")`;
